@@ -1,6 +1,5 @@
 # CDLDM-T-FS-RFFI
 
-Python implementation of the revised manuscript’s CDLDM and CDLDM-T methods for few-shot radio-frequency fingerprint identification. This release provides a runnable **ORACLE** example, not an ADS-B data loader. The model, loss, and metric modules can be reused when adding an ADS-B data adapter.
 
 ## Setup
 
